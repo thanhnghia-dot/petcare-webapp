@@ -1,0 +1,161 @@
+/* --- Mở bài --- */
+.shop-intro {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #10b981, #3b82f6);
+  color: #fff;
+  border-radius: 12px;
+  margin-bottom: 4rem;
+}
+
+.shop-intro h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.shop-intro p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.shop-intro .btn-primary {
+  background: #fff;
+  color: #10b981;
+  font-weight: bold;
+  padding: 0.8rem 2rem;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.shop-intro .btn-primary:hover {
+  transform: scale(1.05);
+  background: #f0f0f0;
+}
+
+/* --- Thân bài --- */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.product-image {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.05);
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #f87171;
+  color: #fff;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.8rem;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: space-around;
+  opacity: 0;
+  padding: 1rem;
+  transition: opacity 0.3s;
+}
+
+.product-card:hover .card-overlay {
+  opacity: 1;
+}
+
+.btn-cart, .btn-detail {
+  background: #10b981;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn-cart:hover, .btn-detail:hover {
+  background: #059669;
+  transform: scale(1.05);
+}
+
+.product-info {
+  padding: 1rem;
+  text-align: center;
+}
+
+.product-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.product-info p {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  color: #555;
+}
+
+.price {
+  font-weight: bold;
+  color: #111;
+}
+
+/* --- Kết bài --- */
+.shop-footer {
+  text-align: center;
+  margin-top: 4rem;
+}
+
+.shop-footer p {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.shop-footer .btn-secondary {
+  background: #3b82f6;
+  color: #fff;
+  padding: 0.8rem 2rem;
+  border-radius: 12px;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.shop-footer .btn-secondary:hover {
+  transform: scale(1.05);
+  background: #2563eb;
+}

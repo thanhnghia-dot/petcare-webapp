@@ -1,0 +1,72 @@
+.cart-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* Container giỏ hàng */
+.cart-container {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Bảng giỏ hàng */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.cart-table th,
+.cart-table td {
+  text-align: left;
+  padding: 12px 15px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.cart-table th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  color: #374151;
+}
+
+.cart-total td {
+  font-weight: 700;
+  color: #111827;
+  border-top: 2px solid #d1d5db;
+}
+
+/* Nút thanh toán */
+.cart-actions {
+  text-align: right;
+}
+
+.btn-pay {
+  padding: 10px 20px;
+  background-color: #3b82f6;
+  color: #ffffff;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-pay:hover {
+  background-color: #2563eb;
+}
+
+/* Responsive cho mobile */
+@media (max-width: 640px) {
+  .cart-table th,
+  .cart-table td {
+    padding: 8px 10px;
+  }
+
+  .btn-pay {
+    width: 100%;
+  }
+}

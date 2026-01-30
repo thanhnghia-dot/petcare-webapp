@@ -1,0 +1,67 @@
+/* AdoptDetail.css */
+.adopt-detail {
+  display: grid;
+  gap: 24px;
+}
+
+@media(min-width: 768px) {
+  .adopt-detail {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.adopt-main, .adopt-aside {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.1);
+}
+
+.adopt-main .pet-image {
+  height: 320px; /* tương đương h-80 */
+  background-color: #f1f5f9; /* slate-100 */
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.adopt-main h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.adopt-main p {
+  margin-top: 8px;
+  color: #374151; /* slate-700 */
+}
+
+.adopt-aside p {
+  font-weight: 600;
+}
+
+.adopt-aside ul {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #4b5563; /* slate-600 */
+  list-style: none;
+  padding-left: 0;
+}
+
+.adopt-aside ul li {
+  margin-bottom: 4px;
+}
+
+.adopt-aside button {
+  margin-top: 16px;
+  width: 100%;
+  padding: 8px 16px;
+  background-color: #059669; /* emerald-600 */
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.adopt-aside button:hover {
+  background-color: #047857; /* hover đậm hơn */
+}

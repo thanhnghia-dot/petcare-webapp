@@ -1,0 +1,260 @@
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.pets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.pet-card {
+  background: #fff;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.pet-card:hover {
+  border-color: #2196f3;
+}
+.pet-card.active {
+  border-color: #2196f3;
+  box-shadow: 0 4px 10px rgba(33,150,243,0.2);
+}
+
+.pet-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #2196f3;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.pet-info h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+.pet-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.btn-add-record {
+  align-self: flex-start;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 8px;
+  background: #2196f3;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-add-record:hover {
+  background: #1976d2;
+}
+
+.records-section h3 {
+  margin-bottom: 10px;
+}
+
+.records-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+.records-table th, .records-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+.records-table th {
+  background: #f7f9fc;
+  font-weight: 600;
+}
+.records-table tr:hover {
+  background: #fafafa;
+}
+
+.btn-edit, .btn-delete {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 5px;
+  font-size: 0.85rem;
+}
+.btn-edit {
+  background: #ff9800;
+  color: #fff;
+}
+.btn-delete {
+  background: #f44336;
+  color: #fff;
+}
+
+/* Modal */
+/* Overlay tối nền */
+.modal-overlay1 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Khung modal */
+.modal-content1 {
+  background: #fff;
+  width: 500px;
+  max-width: 90%;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  padding: 20px;
+  animation: fadeInUp 0.3s ease;
+}
+
+/* Header modal */
+.modal-header1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #eee;
+  margin-bottom: 15px;
+}
+
+.modal-header1 h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.modal-close1 {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: #666;
+}
+.modal-close1:hover {
+  color: #000;
+}
+
+/* Form input */
+.form-group1 {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group1 label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.form-group1 input,
+.form-group1 select,
+.form-group1 textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.form-group1 input:focus,
+.form-group1 select:focus,
+.form-group1 textarea:focus {
+  border-color: #4CAF50;
+}
+
+/* Actions button */
+.modal-actions1 {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn-cancel1 {
+  background: #f5f5f5;
+  border: 1px solid #ccc;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.btn-cancel1:hover {
+  background: #e2e2e2;
+}
+
+.btn-save1 {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.btn-save1:hover {
+  background: #43a047;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+
+.btn-cancel {
+  padding: 8px 14px;
+  background: #f5f5f5;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.btn-save {
+  padding: 8px 14px;
+  background: #2196f3;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+}
+.btn-save:hover {
+  background: #1976d2;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

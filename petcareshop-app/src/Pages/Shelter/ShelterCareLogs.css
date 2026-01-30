@@ -1,0 +1,33 @@
+.shelter-care-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.shelter-care-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.shelter-care-card {
+  background-color: white;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.shelter-care-header {
+  font-weight: 600;
+}
+
+.shelter-care-date {
+  font-size: 14px;
+  color: #6b7280; /* xám nhạt */
+}
+
+.shelter-care-action {
+  font-size: 14px;
+  color: #374151; /* xám đậm */
+  margin-top: 4px;
+}

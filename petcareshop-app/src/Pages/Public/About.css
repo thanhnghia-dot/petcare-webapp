@@ -1,0 +1,55 @@
+.about {
+  padding: 2rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.about h1, .about h2 {
+  color: #1f2937;
+}
+
+.overview {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.overview img {
+  width: 50%;
+  border-radius: 12px;
+}
+
+.mission-cards, .features-grid, .achievements-grid, .team-grid {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.card, .feature, .achievement-card, .team-member {
+  background: #f9fafb;
+  padding: 1rem;
+  border-radius: 12px;
+  text-align: center;
+  flex: 1 1 calc(33% - 1rem);
+}
+
+.card img, .feature img, .achievement-card img, .team-member img {
+  max-width: 100px;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+}
+
+.reputation img {
+  width: 100%;
+  margin-top: 1rem;
+  border-radius: 12px;
+}
+
+.cta {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.3rem;
+  color: #10b981;
+  margin-top: 2rem;
+}

@@ -1,0 +1,46 @@
+.shelter-app-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.shelter-app-table-wrapper {
+  background-color: white;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow-x: auto;
+}
+
+.shelter-app-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.shelter-app-table th, .shelter-app-table td {
+  padding: 8px;
+  text-align: left;
+}
+
+.shelter-app-table th {
+  font-weight: 600;
+  color: #374151;
+}
+
+.shelter-app-table tr + tr {
+  border-top: 1px solid #e5e7eb;
+}
+
+.shelter-app-btn {
+  padding: 4px 12px;
+  background-color: #10b981; /* emerald-600 */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.shelter-app-btn:hover {
+  background-color: #059669; /* darker emerald */
+}

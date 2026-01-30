@@ -1,0 +1,246 @@
+/* Header */
+.header {
+  width: 100%;
+  background: #ffffff;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #10b981;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+/* Navigation */
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  padding: 0.5rem 0;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #10b981;
+
+}
+
+/* User Actions */
+.user-actions {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+/* Auth buttons */
+.auth-buttons .btn {
+  margin-left: 0.5rem;
+  padding: 0.5rem 1.2rem;
+ 
+
+
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background: #10b981;
+  color: white;
+
+}
+
+.btn-primary:hover {
+  background: #059669;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 2px solid #10b981;
+  color: #10b981;
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: #10b981;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* User Dropdown */
+.user-dropdown-wrapper {
+  position: relative;
+  cursor: pointer;
+}
+
+.user-name {
+  font-weight: 600;
+  color: #333;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.user-name:hover {
+  background: rgba(16,185,129,0.1);
+}
+
+/* Dropdown container */
+.dropdown {
+  position: absolute;
+  top: 120%; /* cách tên user 20% */
+  right: 0;
+  background-color: #ffffff;
+  min-width: 180px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  z-index: 50;
+  padding: 0.5rem 0;
+  font-size: 0.95rem;
+}
+
+/* Dropdown items */
+.dropdown-item {
+  display: block;
+  padding: 0.7rem 1.2rem;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+/* Hover effect for items */
+.dropdown-item:hover {
+  background-color: #10b981; /* xanh PetCare */
+  color: #fff;
+  transform: translateX(4px);
+}
+
+/* Logout item */
+.logout-item {
+  cursor: pointer;
+}
+
+/* Optional: add a small arrow at top of dropdown */
+.dropdown::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  right: 16px;
+  width: 12px;
+  height: 12px;
+  background: #ffffff;
+  transform: rotate(45deg);
+  box-shadow: -2px -2px 5px rgba(0,0,0,0.05);
+  z-index: -1;
+}
+
+/* Responsive: dropdown full width on small screens */
+@media (max-width: 768px) {
+  .dropdown {
+    right: 50%;
+    transform: translateX(50%);
+    min-width: 140px;
+  }
+}
+
+.logout-item {
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .auth-buttons {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+/* Container ul */
+.main-nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Links */
+.main-nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+  padding: 0.5rem 0;
+  transition: color 0.3s ease, transform 0.2s ease;
+  border: none;          /* xóa border */
+  outline: none;         /* xóa outline */
+  background: transparent; /* không có nền */
+  border-radius: 0;      /* không bo góc */
+}
+
+/* Underline animation */
+.main-nav-links li a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -2px;
+  background-color: #10b981; /* màu xanh PetCare */
+  transition: width 0.3s ease;
+}
+
+/* Hover hoặc active */
+.main-nav-links li a:hover::after,
+.main-nav-links li a.active::after {
+  width: 100%;
+}
+
+/* Hover color + lift */
+.main-nav-links li a:hover {
+  color: #10b981;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-nav-links {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+}

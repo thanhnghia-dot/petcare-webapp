@@ -1,0 +1,106 @@
+.owner-health-page {
+  max-width: 800px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+.select-pet {
+  margin: 15px 0;
+}
+
+.select-pet label {
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.add-record-form {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  background-color: #f9f9f9;
+}
+
+.add-record-form h3 {
+  margin-top: 0;
+}
+
+.form-row {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-row label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.btn-add {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-add:hover {
+  background-color: #0056b3;
+}
+
+.records-list {
+  margin-top: 20px;
+}
+
+.record-item {
+  border-left: 3px solid #007bff;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  background-color: #f1f7ff;
+  border-radius: 5px;
+}
+
+.record-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.record-type.vaccination {
+  color: green;
+}
+
+.record-type.allergy {
+  color: orange;
+}
+
+.record-type.treatment {
+  color: red;
+}
+
+.record-date {
+  font-style: italic;
+}
+
+.record-vet {
+  font-style: italic;
+}
+
+.record-desc {
+  margin: 0;
+}

@@ -1,0 +1,120 @@
+.contact-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+/* --- Mở bài --- */
+.contact-intro {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.contact-intro h1 {
+  font-size: 2.5rem;
+  color: #059669;
+  margin-bottom: 1rem;
+}
+
+.contact-intro p {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+/* --- Thân bài --- */
+.contact-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+}
+
+/* Thông tin công ty */
+.contact-info {
+  flex: 1 1 300px;
+  background: #f3f4f6;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.contact-info h2 {
+  margin-bottom: 1rem;
+  color: #3b82f6;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-info li {
+  margin-bottom: 0.8rem;
+  color: #111;
+}
+
+/* Form liên hệ */
+.contact-form {
+  flex: 2 1 400px;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form form label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  color: #111;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.contact-form button {
+  background: #10b981;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.contact-form button:hover {
+  background: #059669;
+  transform: scale(1.05);
+}
+
+.sent-message {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #059669;
+  padding: 2rem;
+  background: #e6fffa;
+  border-radius: 12px;
+}
+
+/* --- Kết bài --- */
+.contact-footer {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 1.1rem;
+  color: #333;
+}
+.map-container {
+  margin-top: 1.5rem;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,452 @@
+/* OwnerAppointments.css */
+
+/* --- Reset cơ bản --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.appointment-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px 30px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.appointment-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.form-group select,
+.form-group input[type="date"] {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.form-group select:focus,
+.form-group input[type="date"]:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0,123,255,0.2);
+}
+
+.vet-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.vet-card {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  flex: 1 1 300px;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.vet-card:hover {
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+
+.vet-card.selected {
+  border: 2px solid #007bff;
+}
+
+.vet-card h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+.vet-card p {
+  margin-bottom: 6px;
+  color: #555;
+  font-size: 14px;
+}
+
+.slot-btn {
+  margin: 3px;
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.slot-btn.available {
+  background-color: #4CAF50; /* xanh lá */
+  color: white;
+}
+
+.slot-btn.busy {
+  background-color: #f44336; /* đỏ */
+  color: white;
+  cursor: not-allowed;
+}
+
+.slot-btn.available {
+  background-color: #e6f7ff;
+  color: #007bff;
+}
+
+.slot-btn.available:hover {
+  background-color: #ccefff;
+}
+
+
+
+.btn-book {
+  display: block;
+  margin: 20px auto 30px;
+  padding: 12px 25px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-book:hover {
+  background-color: #0056b3;
+}
+
+h3 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 22px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  background-color: #fff;
+  padding: 12px 20px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  font-size: 14px;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: white;
+  z-index: 9999;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.toast.success {
+  background-color: #28a745;
+}
+
+.toast.error {
+  background-color: #dc3545;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .vet-list {
+    flex-direction: column;
+  }
+
+  .vet-card {
+    flex: 1 1 100%;
+  }
+}
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  z-index: 999;
+  opacity: 0.95;
+}
+
+.toast.success {
+  background-color: #4caf50;
+}
+
+.toast.error {
+  background-color: #f44336;
+}
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.checkbox-group:hover {
+  background-color: #eef2f7;
+  border-color: #bbb;
+}
+
+.checkbox-group input[type="checkbox"] {
+  margin-right: 10px;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.checkbox-group span {
+  font-size: 16px;
+  color: #333;
+  user-select: none;
+}
+
+/* Nếu checkbox được chọn */
+.checkbox-group input[type="checkbox"]:checked + span {
+  font-weight: 600;
+  color: #007bff;
+}
+
+/* Đảm bảo list checkbox không bị lặp hiển thị quá sát */
+.checkbox-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px; /* Khoảng cách giữa các checkbox */
+}
+.appointments-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.appointment-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.appointment-card:hover {
+  transform: translateY(-4px);
+}
+
+.appointment-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+
+.status-tag {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.status-tag.PENDING { background: #f39c12; }
+.status-tag.CONFIRMED { background: #27ae60; }
+.status-tag.CANCELLED { background: #e74c3c; }
+
+.appointment-body p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+  color: #333;
+}
+.form-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.pets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.pet-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  padding: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pet-card:hover {
+  border-color: #3498db;
+  transform: translateY(-2px);
+}
+
+.pet-card.selected {
+  border-color: #3498db;
+  background: #ecf6fd;
+}
+
+.pet-avatar {
+  width: 40px;
+  height: 40px;
+  background: #3498db;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+  font-size: 1rem;
+}
+
+.pet-info {
+  flex: 1;
+}
+
+.pet-info h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.pet-info p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.checkbox input {
+  width: 18px;
+  height: 18px;
+}
+.section-title {
+  margin-top: 30px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.completed-appointments {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.completed-card {
+  background: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  padding: 16px 20px;
+  transition: transform 0.2s ease;
+}
+
+.completed-card:hover {
+  transform: translateY(-4px);
+}
+
+.completed-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+.header-left h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #34495e;
+}
+
+.vet-name {
+  display: block;
+  font-size: 0.9rem;
+  color: #7f8c8d;
+}
+
+.completed-date {
+  font-size: 0.85rem;
+  color: #95a5a6;
+}
+
+.completed-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.info-box {
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-box strong {
+  margin-right: 6px;
+}
+
+/* Different colors per type */
+.info-box.diagnosis {
+  background: #eaf6ff;
+  border-left: 4px solid #3498db;
+}
+
+.info-box.treatment {
+  background: #fef6e4;
+  border-left: 4px solid #f39c12;
+}
+
+.info-box.prescription {
+  background: #eafaf1;
+  border-left: 4px solid #2ecc71;
+}

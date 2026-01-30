@@ -1,0 +1,77 @@
+.shelter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.shelter-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.shelter-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+}
+
+.shelter-btn.add {
+  background-color: #10b981; /* màu xanh emerald */
+  color: white;
+}
+
+.shelter-btn.update {
+  background-color: white;
+  border: 1px solid #d1d5db;
+  color: #111827;
+}
+
+.shelter-btn.delete {
+  background-color: #ef4444; /* màu đỏ rose */
+  color: white;
+}
+
+.shelter-pet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.shelter-pet-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 12px;
+}
+
+.shelter-pet-img {
+  height: 144px;
+  background-color: #e5e7eb; /* màu xám nhạt */
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.shelter-pet-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.shelter-pet-name {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+
+.shelter-pet-status {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.shelter-pet-actions {
+  display: flex;
+  gap: 8px;
+}

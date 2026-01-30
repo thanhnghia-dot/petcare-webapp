@@ -1,0 +1,357 @@
+/* ============ GLOBAL PAGE STYLING ============ */
+.owner-page-modern {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background: #f6f7fb;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #1f2937;
+}
+
+/* ============ GRID LAYOUT ============ */
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+}
+
+/* ============ LEFT PANEL ============ */
+.left-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Add Pet Card */
+.add-pet-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.08);
+  border-top: 4px solid #4f46e5; /* Accent color */
+}
+
+.add-pet-card h3 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 0.95rem;
+}
+
+.form-grid textarea {
+  grid-column: 1 / -1;
+  resize: vertical;
+}
+
+.btn-add {
+  margin-top: 10px;
+  padding: 10px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-add:hover {
+  background: #4338ca;
+}
+
+/* Pet Tabs */
+.pet-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pet-tab {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: 0.3s;
+}
+
+.pet-tab.active {
+  background: #4f46e5;
+  color: #fff;
+  border-color: #4f46e5;
+}
+
+/* ============ RIGHT PANEL ============ */
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Pet Info Card */
+.pet-info-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.08);
+  position: relative;
+}
+
+.pet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-delete {
+  background: #ef4444;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-delete:hover {
+  background: #dc2626;
+}
+
+.pet-info-card p {
+  margin: 5px 0;
+}
+
+/* Health Records Card */
+/* HealthRecordsTab.css */
+
+/* Card container */
+.health-records-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 20px;
+  margin-top: 20px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card title */
+.health-records-card h3 {
+  margin-bottom: 16px;
+  color: #333;
+  font-size: 1.4rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+/* Each record item */
+.record-item {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  border-left: 4px solid #ccc;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.record-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Record header (type, date, vet) */
+.record-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+/* Type badge */
+.record-type {
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #fff;
+}
+
+/* Different colors by type */
+.record-type.general {
+  background-color: #6c757d; /* gray */
+}
+.record-type.vaccination {
+  background-color: #28a745; /* green */
+}
+.record-type.allergy {
+  background-color: #dc3545; /* red */
+}
+
+/* Date */
+.record-date {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* Vet name */
+.record-vet {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #007bff;
+  margin-left: 10px;
+}
+
+/* Description */
+.record-desc {
+  margin: 4px 0 0 0;
+  font-size: 0.9rem;
+  color: #333;
+  line-height: 1.4;
+}
+
+
+/* ============ ICONS ============ */
+.pet-tab::before {
+  content: '🐾'; /* paw icon */
+}
+
+.add-pet-card h3::before {
+  content: '➕';
+}
+
+.health-records-card h3::before {
+  content: '🩺';
+}
+
+/* ============ RESPONSIVE ============ */
+@media screen and (max-width: 900px) {
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.pet-image {
+  border-radius: 12px !important; /* bo nhẹ, không tròn */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.health-records-container {
+  margin-top: 20px;
+  padding: 20px;
+  background: #f9fbfc;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.records-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #2c3e50;
+  border-left: 5px solid #1abc9c;
+  padding-left: 10px;
+}
+
+.no-records {
+  font-style: italic;
+  color: #888;
+  padding: 10px;
+}
+
+.records-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.record-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  border-left: 5px solid #3498db;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.record-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.record-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.record-tag {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.record-tag.vaccination {
+  background-color: #27ae60;
+}
+
+.record-tag.checkup {
+  background-color: #2980b9;
+}
+
+.record-tag.surgery {
+  background-color: #c0392b;
+}
+
+.record-tag.unknown {
+  background-color: #7f8c8d;
+}
+
+.record-date,
+.record-vet {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.record-body {
+  font-size: 0.95rem;
+  color: #333;
+  margin-top: 5px;
+}
